@@ -33,9 +33,9 @@ env/
 .env/
 
 # Artifacts & Local storage
-/sample/public/slides/
-/synthio-labs/backend/extracted_images/
-/synthio-labs/backend/pptx_storage/
+/frontend/public/slides/
+/backend/extracted_images/
+/backend/pptx_storage/
 
 # Sensitive Docs
 *CHECKLIST.md

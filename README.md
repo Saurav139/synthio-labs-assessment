@@ -26,7 +26,7 @@ An AI-powered presentation platform that uses OpenAI's Realtime API to provide i
 
 ### 2. Setup Environment
 
-Create a `.env.local` file in the `sample/` directory:
+Create a `.env.local` file in the `frontend/` directory:
 ```env
 OPENAI_API_KEY=your_key_here
 NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
@@ -36,14 +36,14 @@ NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
 
 #### Start the Backend (Python)
 ```bash
-cd synthio-labs/backend
+cd backend
 pip install -r requirements.txt
 uvicorn main:app --reload --port 8000
 ```
 
 #### Start the Frontend (Next.js)
 ```bash
-cd sample
+cd frontend
 npm install
 npm run dev
 ```
