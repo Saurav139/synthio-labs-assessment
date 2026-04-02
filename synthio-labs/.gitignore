@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Audio test outputs
+*.mp3
+
+# Test scripts
+audio_test.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
