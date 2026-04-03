@@ -46,3 +46,7 @@ env/
 # Test scripts
 simple-realtime-test.js
 test-realtime.js
+
+# Audio
+*.mp3
+*.mps
